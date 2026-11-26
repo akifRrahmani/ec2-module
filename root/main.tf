@@ -3,8 +3,8 @@ module "ec2_instance_module" {
 
     # Aapke child module ke variables (agar default change karna ho toh edit karein)
     ami_values     = "ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-*"
-    ami_owner      = "099720109477"
+    ami_owner      = var.ami_owner
     key_name       = "mykey"
-    instance_type  = "t3.micro"
-    instance_count = 3
+    instance_type  = var.instance_type
+    instance_count = var.instance_count
 }
