@@ -22,3 +22,20 @@ variable "instance_count" {
   type    = number
   default = 3
 }
+
+
+variable "env" {
+  type        = string
+  description = "Environment name (e.g., prod, dev)"
+}
+
+#sg
+variable "aws_region" {
+  type    = string
+  default = "us-east-1"
+}
+
+variable "ports" {
+  type    = list(number)
+  default = [22, 80, 443] # Jitne ports kholne hon unki list
+}

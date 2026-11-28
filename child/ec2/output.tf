@@ -9,3 +9,7 @@ output "instance_id" {
 output "private_ip" {
   value = aws_instance.terra[*].private_ip
 }
+
+output "security_group_ids" {
+  value = aws_security_group.web_sg[*].id
+}
