@@ -10,5 +10,15 @@ variable "instance_type" {
 
 variable "instance_count" {
     type = number
-    default = 2
+    default = 1
+}
+
+variable "instance_type_dev" {
+    type = string
+    default = "t3.micro"
+}
+
+variable "instance_count_dev" {
+    type = number
+    default = 1
 }
